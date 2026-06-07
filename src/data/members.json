@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "id": "jennie",
+      "stageName": "Jennie",
+      "fullName": "Kim Jennie (김제니)",
+      "nationality": "🇰🇷",
+      "birthDate": "January 16, 1996",
+      "debut": "August 2016",
+      "roles": ["Main Rapper", "Lead Vocalist"],
+      "quote": "...who wanna rock with Jennie",
+      "overview": "Jennie Kim is a South Korean singer, rapper, and actress known for her charismatic stage presence and versatile artistry. Debuting with BLACKPINK in 2016, she later launched a successful solo career with hits such as SOLO, Mantra, and tracks from her album Ruby.",
+      "colors": {
+        "primary": "#E0115F",
+        "secondary": "#000000",
+        "accent": "#FFB6C1",
+        "text": "#F5F5F5"
+      },
+      "icon": {
+        "name": "Gem",
+        "library": "lucide-react"
+      },
+      "images": {
+        "profile": "/background/jennie-5.webp",
+        "banner": "/banner/jennie-banner.jpg"
+      },
+      "socials": {
+        "instagram": "https://instagram.com/jennierubyjane",
+        "youtube": "https://youtube.com/@JENNIERUBYJANE",
+        "twitter": "https://twitter.com/BLACKPINK"
+      },
+      "albums": [
+        {
+          "name": "Ruby",
+          "year": "2025",
+          "theme": "Luxury, confidence, elegance",
+          "trackCount": 15,
+          "duration": "41:30",
+          "spotifyUrl": "https://open.spotify.com/album/ruby-jennie",
+          "featuredQuote": "LIKE JENNIE",
+          "image": "/album/ruby.jpg",
+          "tracks": [
+            {
+              "number": 1,
+              "title": "Intro: Jane (with FKJ)",
+              "duration": "1:38"
+            },
+            {
+              "number": 2,
+              "title": "like JENNIE",
+              "duration": "2:03",
+              "music": "/music/jennie/like-jennie.mpeg"
+            },
+            { "number": 3, "title": "start a war", "duration": "2:45" },
+            {
+              "number": 4,
+              "title": "Handlebars (ft. Dua Lipa)",
+              "duration": "3:04"
+            },
+            {
+              "number": 5,
+              "title": "with the IE (way up)",
+              "duration": "2:43"
+            },
+            {
+              "number": 6,
+              "title": "ExtraL (ft. Doechii)",
+              "duration": "2:47"
+            },
+            {
+              "number": 7,
+              "title": "Mantra",
+              "duration": "2:16",
+              "music": "/music/jennie/mantra.mpeg"
+            },
+            {
+              "number": 8,
+              "title": "Love Hangover (ft. Dominic Fike)",
+              "duration": "3:00"
+            },
+            {
+              "number": 9,
+              "title": "ZEN",
+              "duration": "3:21",
+              "music": "/music/jennie/zen.mpeg"
+            },
+            {
+              "number": 10,
+              "title": "Damn Right (ft. Childish Gambino & Kali Uchis)",
+              "duration": "3:50"
+            },
+            { "number": 11, "title": "F.T.S.", "duration": "2:32" },
+            { "number": 12, "title": "Filter", "duration": "2:31" },
+            { "number": 13, "title": "Seoul City", "duration": "2:44" },
+            { "number": 14, "title": "Starlight", "duration": "2:48" },
+            { "number": 15, "title": "twin", "duration": "3:28" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "jisoo",
+      "stageName": "Jisoo",
+      "fullName": "Kim Ji-soo (김지수)",
+      "nationality": "🇰🇷",
+      "birthDate": "January 3, 1995",
+      "debut": "August 2016",
+      "roles": ["Lead Vocalist", "Visual"],
+      "quote": "...blooming like a flower",
+      "overview": "Jisoo Kim is a South Korean singer and actress celebrated for her elegant visuals, warm personality, and distinctive vocal tone. Alongside her activities with BLACKPINK, she has built a successful acting career and released solo music, including her EP Amortage.",
+      "colors": {
+        "primary": "#C084FC",
+        "secondary": "#000000",
+        "accent": "#E9D5FF",
+        "text": "#F5F5F5"
+      },
+      "icon": {
+        "name": "Flower",
+        "library": "lucide-react"
+      },
+      "images": {
+        "profile": "/background/jisoo-1.jpg",
+        "banner": "/banner/jisoo-banner.jpg"
+      },
+      "socials": {
+        "instagram": "https://instagram.com/sooyaaa__",
+        "youtube": "https://youtube.com/@sooyaaa__",
+        "twitter": "https://twitter.com/BLACKPINK"
+      },
+      "albums": [
+        {
+          "name": "Amortage",
+          "year": "2025",
+          "theme": "Romantic, cinematic, elegant",
+          "trackCount": 4,
+          "duration": "12:14",
+          "spotifyUrl": "https://open.spotify.com/album/amortage-jisoo",
+          "featuredQuote": "Four fragments of love",
+          "image": "/album/amortage.png",
+          "tracks": [
+            { "number": 1, "title": "Earthquake", "duration": "3:10" },
+            { "number": 2, "title": "Your Love", "duration": "2:53" },
+            { "number": 3, "title": "Tears", "duration": "3:02" },
+            { "number": 4, "title": "Hugs & Kisses", "duration": "3:09" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "rose",
+      "stageName": "Rosé",
+      "fullName": "Park Chae-young (박채영)",
+      "nationality": "🇳🇿",
+      "birthDate": "February 11, 1997",
+      "debut": "August 2016",
+      "roles": ["Main Vocalist", "Lead Dancer"],
+      "quote": "...singing through the midnight sky",
+      "overview": "Rosé Park is a Korean-New Zealand singer and songwriter recognized for her unique voice and emotional performances. She gained international acclaim through BLACKPINK and her solo releases, including On The Ground, Gone, and her album Rosie.",
+      "colors": {
+        "primary": "#F9A8D4",
+        "secondary": "#1F2937",
+        "accent": "#FCE7F3",
+        "text": "#FFFFFF"
+      },
+      "icon": {
+        "name": "Guitar",
+        "library": "lucide-react"
+      },
+      "images": {
+        "profile": "/background/rose-1.jpg",
+        "banner": "/banner/rose-banner.jpg"
+      },
+      "socials": {
+        "instagram": "https://instagram.com/roses_are_rosie",
+        "youtube": "https://youtube.com/@roses_are_rosie",
+        "twitter": "https://twitter.com/BLACKPINK"
+      },
+      "albums": [
+        {
+          "name": "Rosie",
+          "year": "2024",
+          "theme": "Dreamy, emotional, artistic",
+          "trackCount": 12,
+          "duration": "36:28",
+          "spotifyUrl": "https://open.spotify.com/album/rosie-rose",
+          "featuredQuote": "I can't wait for u all to hear everything",
+          "image": "/album/rosie.png",
+          "tracks": [
+            { "number": 1, "title": "number one girl", "duration": "3:36" },
+            { "number": 2, "title": "3am", "duration": "2:58" },
+            { "number": 3, "title": "two years", "duration": "2:55" },
+            { "number": 4, "title": "toxic till the end", "duration": "2:37" },
+            { "number": 5, "title": "drinks or coffee", "duration": "3:10" },
+            {
+              "number": 6,
+              "title": "APT. (with Bruno Mars)",
+              "duration": "2:49"
+            },
+            { "number": 7, "title": "gameboy", "duration": "3:05" },
+            {
+              "number": 8,
+              "title": "stay a little longer",
+              "duration": "3:22"
+            },
+            { "number": 9, "title": "not the same", "duration": "2:58" },
+            { "number": 10, "title": "call it the end", "duration": "2:45" },
+            { "number": 11, "title": "too bad for us", "duration": "3:08" },
+            { "number": 12, "title": "dance all night", "duration": "3:05" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "lisa",
+      "stageName": "Lisa",
+      "fullName": "Lalisa Manobal (ลลิษา มโนบาล)",
+      "nationality": "🇹🇭",
+      "birthDate": "March 27, 1997",
+      "debut": "August 2016",
+      "roles": [
+        "Main Dancer",
+        "Lead Rapper",
+        "Sub Vocalist",
+        "Soloist",
+        "CEO of Lloud"
+      ],
+      "quote": "...she's a rockstar",
+      "overview": "Lalisa Manobal is a Thai rapper, singer, dancer, and performer known for her exceptional dance skills and powerful stage presence. As BLACKPINK's main dancer and rapper, she has achieved global success through solo projects such as LALISA, Money, and her album Alter Ego.",
+      "colors": {
+        "primary": "#FACC15",
+        "secondary": "#000000",
+        "accent": "#FEF08A",
+        "text": "#FFFFFF"
+      },
+      "icon": {
+        "name": "Zap",
+        "library": "lucide-react"
+      },
+      "images": {
+        "profile": "/background/lisa-1.jpg",
+        "banner": "/banner/lisa-banner.jpg"
+      },
+      "socials": {
+        "instagram": "https://instagram.com/lalalalisa_m",
+        "youtube": "https://youtube.com/@wearelloud",
+        "twitter": "https://twitter.com/BLACKPINK"
+      },
+      "albums": [
+        {
+          "name": "Alter Ego",
+          "year": "2025",
+          "theme": "Powerful, edgy, performance-driven",
+          "trackCount": 15,
+          "duration": "42:44",
+          "spotifyUrl": "https://open.spotify.com/album/5eoWRkeplmcCL97afSMJVm",
+          "featuredQuote": "Walked in causing havoc, yes that is a habit",
+          "image": "/background/lisa-1.jpeg",
+          "tracks": [
+            {
+              "number": 1,
+              "title": "Born Again (ft. Doja Cat & RAYE)",
+              "duration": "3:51"
+            },
+            { "number": 2, "title": "Rockstar", "duration": "2:18" },
+            { "number": 3, "title": "Elastigirl", "duration": "2:57" },
+            { "number": 4, "title": "Thunder", "duration": "2:48" },
+            {
+              "number": 5,
+              "title": "New Woman (ft. ROSALÍA)",
+              "duration": "2:59"
+            },
+            {
+              "number": 6,
+              "title": "FXCK UP THE WORLD (ft. Future)",
+              "duration": "3:04"
+            },
+            {
+              "number": 7,
+              "title": "Rapunzel (ft. Megan Thee Stallion)",
+              "duration": "2:45"
+            },
+            {
+              "number": 8,
+              "title": "Moonlit Floor (Kiss Me)",
+              "duration": "2:35"
+            },
+            {
+              "number": 9,
+              "title": "When I'm With You (ft. Tyla)",
+              "duration": "2:52"
+            },
+            { "number": 10, "title": "BADGRRRL", "duration": "2:48" },
+            { "number": 11, "title": "Lifestyle", "duration": "2:55" },
+            { "number": 12, "title": "Chill", "duration": "2:44" },
+            { "number": 13, "title": "Dream", "duration": "3:43" },
+            {
+              "number": 14,
+              "title": "FXCK UP THE WORLD (Vixi Solo Version)",
+              "duration": "2:55"
+            },
+            {
+              "number": 15,
+              "title": "Rockstar (Roxi Solo Version)",
+              "duration": "2:30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
